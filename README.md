@@ -7,8 +7,23 @@ You can also read values from the database and use them to control actuators.
 
 This library is designed to work with the ArduinoJson library, which is used to parse JSON data from the PostgreSQL database.
 
+## Alternative
+
+NeonPostgresOverHTTP requires the Neon Proxy which can be self deployed but is only available out of the box on neon.com DBaaS.
+
+I have also created an alternative library that uses the new Neon Data API which is Postgrest extension compatible.
+The Postgrest extension's RESTful API is also supported by other vendors, for example Supabase.
+So if you want to use a vendor neutral library also check out
+
+https://github.com/Bodobolero/PostgrestClient
+
+
+## Table of contents
+
 <!-- toc -- [NeonPostgresOverHTTP library](#neonpostgresoverhttp-library) -->
 - [NeonPostgresOverHTTP library](#neonpostgresoverhttp-library)
+  - [Alternative](#alternative)
+  - [Table of contents](#table-of-contents)
   - [Important note](#important-note)
   - [Usage overview](#usage-overview)
   - [Prerequisites](#prerequisites)
